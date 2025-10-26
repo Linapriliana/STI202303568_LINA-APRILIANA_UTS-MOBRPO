@@ -1,0 +1,35 @@
+name: my_event_planner
+description: A Flutter app to manage and record events like seminars, birthdays, or campus activities.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+  # Untuk penyimpanan file lokal
+  path_provider: ^2.1.2
+
+  # Untuk men-generate ID unik tiap event
+  uuid: ^3.0.7
+
+  # Untuk format tanggal & waktu
+  intl: ^0.18.1
+
+  # Untuk mengambil foto dari kamera
+  camera: ^0.10.5+5
+
+  # Untuk memutar video (lokal/online)
+  video_player: ^2.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
